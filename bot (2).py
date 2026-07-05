@@ -55,12 +55,12 @@ RESPONSES = {
         f"To'liq ro'yxatni saytimizdagi \"Loyihalar\" bo'limidan ko'ring:\n{SAYT_URL}"
     ),
     "📞 Aloqa": (
-        f"📞 Telefon: {TELEFON}\n"
-        f"📧 Email: {EMAIL}\n"
-        f"📍 Manzil: {MANZIL}\n"
-        f"📷 Instagram: {INSTAGRAM}\n"
-        f"💬 Telegram kanal: {TELEGRAM_KANAL}\n\n"
-        f"👥 Mas'ul shaxslar:\n{MASUL_SHAXSLAR}"
+        f"📞 Telefon: {+998 94 352 01 23  +998 93 262 74 75}\n"
+        f"📧 Email: {oyinuchun47@gmail.com}\n"
+        f"📍 Manzil: {https://maps.app.goo.gl/b7tn7mA5ZDjYP6iu6}\n"
+        f"📷 Instagram: {https://www.instagram.com/chortoq.yoshlari?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==}\n"
+        f"💬 Telegram kanal: {https://t.me/chortoq_sardorlari}\n\n"
+        f"👥 Mas'ul shaxslar:\n{@Sayyodbek_Sanjarbekov/https://t.me/Qabuljanov_A}"
     ),
     "📝 Ariza qanday topshiriladi": (
         "Ariza topshirish uchun saytimizga kiring, kerakli yo'nalishni tanlang "
@@ -70,7 +70,7 @@ RESPONSES = {
         "Bolalar Harakati — O'zbekiston Bolalar Tashkilotining Chortoq tuman bo'limi. "
         "Maqsadimiz — bolalar va yoshlarni turli dasturlar orqali rivojlantirish."
     ),
-    "🌐 Saytga o'tish": f"🌐 Saytimiz: {SAYT_URL}",
+    "🌐 Saytga o'tish": f"🌐 Saytimiz: {https://tashkilot-uchun-yordamim.vercel.app/}",
 }
 
 
